@@ -16,8 +16,7 @@ Google Play 上架用的隐私政策与数据删除页。仓库名建议 `versec
 
 ## 发布前必须处理
 
-1. **替换占位符**：把 `[CONTROLLER NAME]`、`[CONTACT EMAIL]` 全部替换成真实的主体名称和联系邮箱。
-   四个 HTML 文件里都有，用编辑器全局替换即可。
+1. **署名已填好**：控制者 `Cozy Cat Games`，联系邮箱 `cozycatgames.legal@gmail.com`（与 `cozy-cat-jigsaw-legal` 一致）。若以后换主体或邮箱，改四个 HTML 里的这两处。
 2. **内容必须与实际发版一致**，否则改页面而不是留着不实描述：
    - 若发版时仍**不接 Firebase**（目前 `Assets/` 下没有 `google-services.json`），删掉隐私政策里
      "Google Analytics for Firebase" 相关的表格行和第 3.2 节的对应条目，Data safety 也同步不申报。
