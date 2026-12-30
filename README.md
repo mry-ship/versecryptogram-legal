@@ -1,7 +1,16 @@
 # Verse Cryptogram · 法务静态页
 
-Google Play 上架用的隐私政策与数据删除页。仓库名建议 `versecryptogram-legal`，开启 GitHub Pages 后地址为
-`https://<用户名>.github.io/versecryptogram-legal/`。
+Google Play 上架用的隐私政策与数据删除页。
+
+已上线（GitHub Pages，分支 `main`，根目录）：
+
+- 入口：https://mry-ship.github.io/versecryptogram-legal/
+- 隐私政策（英文，商店填这个）：https://mry-ship.github.io/versecryptogram-legal/privacy.html
+- 数据删除（英文）：https://mry-ship.github.io/versecryptogram-legal/data-deletion.html
+- 隐私政策（中文）：https://mry-ship.github.io/versecryptogram-legal/privacy-zh.html
+- 数据删除（中文）：https://mry-ship.github.io/versecryptogram-legal/data-deletion-zh.html
+
+改完文件后 `git push`，Pages 会自动重新构建（约半分钟）。
 
 ## 文件
 
